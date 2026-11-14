@@ -43,8 +43,14 @@ jobs:
 #          - source: hashicorp/vault:2.2.1
 #            tag: vault-2.2.1
 
-          - source: docker.elastic.co/beats/filebeat:7.10.2
-            tag: filebeat-7.10.2
+# docker pull apache/apisix:3.20.0-debian
+
+          - source: apache/apisix:3.20.0-debian
+            tag: apisix-3.20.0-debian
+
+
+#          - source: docker.elastic.co/beats/filebeat:7.10.2
+#            tag: filebeat-7.10.2
 
 #          - source: gitlab/gitlab-ce:14.10.0-ce.0
 #            tag: gitlab-ce-14.10.0-ce.0
