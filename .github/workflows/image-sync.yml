@@ -43,10 +43,14 @@ jobs:
 #          - source: hashicorp/vault:2.2.1
 #            tag: vault-2.2.1
 
-# docker pull apache/apisix:3.20.0-debian
+# docker pull apache/apisix:3.20.0-debian   stirlingtools/stirling-pdf:3.5.0
 
-          - source: apache/apisix:3.20.0-debian
-            tag: apisix-3.20.0-debian
+#          - source: apache/apisix:3.20.0-debian
+#            tag: apisix-3.20.0-debian
+
+          - source: stirlingtools/stirling-pdf:3.5.0
+            tag: stirling-pdf-3.5.0
+
 
 
 #          - source: docker.elastic.co/beats/filebeat:7.10.2
