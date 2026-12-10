@@ -48,13 +48,25 @@ jobs:
 #          - source: apache/apisix:3.20.0-debian
 #            tag: apisix-3.20.0-debian
 
-          - source: stirlingtools/stirling-pdf:3.5.0
-            tag: stirling-pdf-3.5.0
+#          - source: stirlingtools/stirling-pdf:3.5.0
+#            tag: stirling-pdf-3.5.0
 
 
 
 #          - source: docker.elastic.co/beats/filebeat:7.10.2
 #            tag: filebeat-7.10.2
+
+
+          - source: docker.elastic.co/beats/filebeat:7.17.29
+            tag: filebeat-7.17.29
+          - source: docker.elastic.co/kibana/kibana:7.17.29
+            tag: kibana-7.17.29
+          - source: docker.elastic.co/logstash/logstash:7.17.29
+            tag: logstash-7.17.29
+          - source: docker.elastic.co/elasticsearch/elasticsearch:7.17.29
+            tag: elasticsearch-7.17.29
+
+
 
 #          - source: gitlab/gitlab-ce:14.10.0-ce.0
 #            tag: gitlab-ce-14.10.0-ce.0
