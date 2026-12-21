@@ -43,7 +43,10 @@ jobs:
 #          - source: hashicorp/vault:2.2.1
 #            tag: vault-2.2.1
 
-# docker pull apache/apisix:3.20.0-debian   stirlingtools/stirling-pdf:3.5.0
+# docker pull apache/apisix:3.20.0-debian   stirlingtools/stirling-pdf:3.5.0   keycloak/keycloak:26.8.4
+
+          - source: keycloak/keycloak:26.8.4
+            tag: keycloak-26.8.4
 
 #          - source: apache/apisix:3.20.0-debian
 #            tag: apisix-3.20.0-debian
@@ -57,8 +60,8 @@ jobs:
 #            tag: filebeat-7.10.2
 
 
-          - source: docker.elastic.co/beats/auditbeat:7.17.29
-            tag: auditbeat-7.17.29
+#          - source: docker.elastic.co/beats/auditbeat:7.17.29
+#            tag: auditbeat-7.17.29
 #          - source: docker.elastic.co/beats/filebeat:7.17.29
 #            tag: filebeat-7.17.29
 #          - source: docker.elastic.co/kibana/kibana:7.17.29
