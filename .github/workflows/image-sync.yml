@@ -46,7 +46,7 @@ jobs:
 # docker pull openpolicyagent/opa:1.23.3
 
           - source: openpolicyagent/opa:1.23.3
-            tag: openpolicyagent-opa:1.23.3
+            tag: openpolicyagent-opa-1.23.3
 
 #          - source: keycloak/keycloak:26.8.4
 #            tag: keycloak-26.8.4
