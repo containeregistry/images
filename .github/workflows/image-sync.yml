@@ -43,10 +43,13 @@ jobs:
 #          - source: hashicorp/vault:2.2.1
 #            tag: vault-2.2.1
 
-# docker pull apache/apisix:3.20.0-debian   stirlingtools/stirling-pdf:3.5.0   keycloak/keycloak:26.8.4
+# docker pull openpolicyagent/opa:1.23.3
 
-          - source: keycloak/keycloak:26.8.4
-            tag: keycloak-26.8.4
+          - source: openpolicyagent/opa:1.23.3
+            tag: openpolicyagent-opa:1.23.3
+
+#          - source: keycloak/keycloak:26.8.4
+#            tag: keycloak-26.8.4
 
 #          - source: apache/apisix:3.20.0-debian
 #            tag: apisix-3.20.0-debian
